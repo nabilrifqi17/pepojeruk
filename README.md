@@ -19,10 +19,8 @@ Repositori ini berisi implementasi proyek mata kuliah **Pengenalan Pola** untuk 
 
 ## Tautan Penting
 
-> Silakan isi tautan berikut setelah diunggah/dibagikan:
-
-- **Google Colab Notebook:** `[Tautan Google Colab — isi di sini]`
-- **Google Drive Dataset:** `[Tautan Google Drive Dataset — isi di sini]`
+- **Google Colab Notebook:** `https://github.com/nabilrifqi17/pepojeruk `
+- **Google Drive Dataset:** `https://drive.google.com/drive/folders/1MIo-dy23xehu1r8Sy8cFQmNS5Xvgl0_f?usp=sharing`
 
 ---
 
